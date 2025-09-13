@@ -1,7 +1,7 @@
 - [Home](Home)
   - [Tools & Plugins](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Tools-&-Plugins)
   - [Extracting Game Files](Extracting-game-files)
-  - [Creating UE Project](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Creating-Uproject)
+  - [Creating Unity Project](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Creating-Uproject)
   - [Packaging Mods](Packaging-Mods)
   - [Installing Mods](Installing-Mods)
 
@@ -9,19 +9,19 @@
   - [Overview](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Textures#overview)
   - [Previewing and Exporting](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Textures#previewing-and-exporting)
   - [Converting to TGA](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Textures#converting-to-tga)
-  - [Importing to UE](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Textures#importing-to-ue)
+  - [Importing to Unity](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Textures#importing-to-unity)
 
 - [Models](Models)
   - [Overview](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Models#overview)
   - [Previewing and Exporting](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Models#previewing-and-exporting)
   - [Importing to Blender](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Models#importing-to-blender)
-  - [Importing to UE](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Models#importing-to-ue)
+  - [Importing to Unity](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Models#importing-to-unity)
   - [Custom Model Import Guide](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Custom-Model-Import-Guide)
 
 - [Materials](Materials)
   - [Overview](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Materials#overview)
   - [Previewing and exporting](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Materials#previewing-and-exporting)
-  - [Workflow in UE](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Materials#workflow-in-ue)
+  - [Workflow in Unity](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Materials#workflow-in-unity)
   - [Dynamic Material](Dynamic-Material)
   - [Creating A Material Instance](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Creating-A-Material-Instance)
 
@@ -43,6 +43,3 @@
 - [Audio](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Audio)
   - [Overview](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Audio#overview)
   - [Workflow](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Audio#workflow)
-
-- [Modifying Uasset](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Modifying-Uasset)
-  - [Workflow in UassetGUI](https://github.com/Horizon-Walker-Modding-Team/Horizon-Walker-Modding-Guide/wiki/Modifying-Uasset#workflow-in-uassetgui)
